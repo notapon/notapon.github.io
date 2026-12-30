@@ -25,7 +25,7 @@
 <meta name="google-site-verification" content="asvbd8uvQw0xCYVydpkibWwrCaiF4nDUmHzdpgsMAoc">
 <link rel="canonical" href="https://notapon.github.io/">
 <link rel="preload" href="a/archivo.e3a28eade2.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="a/stile.822dd6a82c.css">
+<link rel="stylesheet" href="a/stile.c64447ea66.css">
 <script src="a/cornice.f002520a74.js" integrity="sha256-8AJSCnR43l9g1WO5tWGLQ/kfPLZlJGyttYJZ/9ntrQ8=" crossorigin></script>
 </head>
 <body>
@@ -33,7 +33,7 @@
 <canvas id="scene" aria-hidden="true"></canvas>
 <div id="teli" aria-hidden="true"><img alt=""><img alt=""><div class="tty"><p><b>apon@github:~$</b> ls plugin/</p><p><i>TitanHub</i><span>lobby, selettore server, pvp, launch pad</span></p><p><i>GravityStaffMode</i><span>vanish, invsee, freeze, random tp</span></p><p><i>LightningGrimAddons</i><span>anticheat con ban su tutta la rete</span></p><p><b>apon@github:~$</b> <u></u></p></div></div>
 <i id="v1"></i><i id="v2"></i><i id="buio"></i><i id="luce"></i>
-<div id="opz"><button id="lingua" type="button" aria-label="Switch to English">EN</button></div>
+<div id="opz"><button id="lingua" type="button" data-l="it" aria-label="Switch to English"><span>IT</span><span>EN</span></button></div>
 <div id="isola" data-m="occhi" role="region" aria-label="Orbit">
 <div class="occhi"><svg class="sguardo" viewBox="0 0 21 15" aria-hidden="true"><g><rect x="5.400" y="3.500" width="3.200" height="8" rx="1.600" fill="#fff"/><rect x="12.400" y="3.500" width="3.200" height="8" rx="1.600" fill="#fff"/></g></svg><p class="saluto"><b id="ciao"></b><small id="data"></small></p><span id="ora"></span></div>
 <div class="musica"><div class="pill"><button type="button" class="largo" aria-label="Apri il player"><i class="vinile"></i><b class="titolo"></b></button><button type="button" class="pausa" aria-label="Pausa"><svg viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></button><span class="eq"><i></i><i></i><i></i><i></i></span></div>
@@ -77,7 +77,7 @@ Io ci metto il resto.</p>
 <section id="computer">
 <svg id="tinte" width="0" height="0" aria-hidden="true"><defs><linearGradient id="i-nero" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#2c3644"/><stop offset="1" stop-color="#080a0f"/></linearGradient><linearGradient id="i-titan" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#4fd08a"/><stop offset="1" stop-color="#0f6b45"/></linearGradient><linearGradient id="i-staff" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#9a6bff"/><stop offset="1" stop-color="#4526a8"/></linearGradient><linearGradient id="i-grim" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#2aa8ea"/><stop offset="1" stop-color="#0a3767"/></linearGradient><linearGradient id="i-fulmine" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#53c8ff"/></linearGradient><linearGradient id="i-luce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient></defs></svg>
 <div class="in" data-cam="pcA"><h2>Siediti un attimo</h2><p class="lead">Ho lasciato il computer acceso. Dentro ci sono i miei progetti: aprili, spostali, oppure prova i comandi nel terminale.</p></div>
-<div id="posto" data-cam="pcB"><div id="pc" role="region" aria-label="Computer"><div id="icone"></div><div id="finestre"></div><div id="avvio" hidden></div><div id="barra"><button type="button" id="start" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M9.300 4h5.400L21 20h-5.200l-.8-2.700H9L8.200 20H3zM12 8.200 10.200 14h3.600z"/></svg></button><div id="aperte"></div><time id="orol"></time></div></div></div>
+<div id="posto" data-cam="pcB"><div id="pc" role="region" aria-label="Computer"><svg id="sfondo" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg><div id="icone"></div><div id="finestre"></div><div id="avvio" hidden></div><div id="barra"><button type="button" id="start" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M9.300 4h5.400L21 20h-5.200l-.8-2.700H9L8.200 20H3zM12 8.200 10.200 14h3.600z"/></svg></button><div id="aperte"></div><time id="orol"></time></div></div></div>
 </section>
 <section id="chi" data-cam="chi"><div class="in">
 <h2>Chi sono</h2>
@@ -105,8 +105,8 @@ Io ci metto il resto.</p>
 <div id="biscotti" role="region" aria-labelledby="bT" hidden><strong id="bT">Cookie e privacy</strong><p id="bP">Questo sito non usa cookie di tracciamento o pubblicitari. Con il tuo consenso salva solo la lingua scelta, nel tuo browser.</p><details><summary>Dettagli</summary><article class="voci"><p><b>Lingua</b><span>La lingua che scegli. Resta nel tuo browser finché non cambi idea.</span></p><p><b>Consenso</b><span>La tua risposta a questo avviso. Se rifiuti, si cancella quando chiudi la scheda.</span></p><p><b>GitHub</b><span>Ospita il sito e riceve il tuo indirizzo IP.</span></p></article></details><div><button type="button" id="si">Accetta</button><button type="button" id="no" class="vuoto">Rifiuta</button></div></div>
 <dialog id="scheda" aria-labelledby="schedaT"></dialog>
 <dialog id="hei" aria-labelledby="heiT"><svg class="sguardo" viewBox="0 0 21 15" aria-hidden="true"><g><rect x="5.400" y="3.500" width="3.200" height="8" rx="1.600" fill="#fff"/><rect x="12.400" y="3.500" width="3.200" height="8" rx="1.600" fill="#fff"/></g></svg><h2 id="heiT">Hei! Cosa vuoi fare?</h2><p>Se ti incuriosisce come è fatto il sito, scrivimi: te lo racconto volentieri.</p><div><button type="button" id="torna">Torna al sito</button><button type="button" id="scrivi" class="vuoto">Scrivimi</button></div></dialog>
-<script src="a/app.48f9700aa5.js" integrity="sha256-SPlwCqW7XaCeg6z8SFnETC/uBw1wqs8+mk9dmx14hpc=" crossorigin></script>
+<script src="a/app.ea65d9a4cc.js" integrity="sha256-6mXZpMyuga1RMs+yRmfHoppwhYqyI6OPq7jm/ZFWJcs=" crossorigin></script>
 <script src="a/three.f34446bf87.js" integrity="sha256-80RGv4dbX7Dc2TgZ/+HZ4YLUZjTuhV9dkExsSsfNvJU=" crossorigin></script>
-<script src="a/scena.f324565e3d.js" integrity="sha256-8yRWXj3jrs/eUEF1GZct2PZ5hThZY8viFKupZnWLB6A=" crossorigin></script>
+<script src="a/scena.a5d8708c56.js" integrity="sha256-pdhwjFZAgrgfrwW8R2zxgNJPTnd3fMh99BoI+Rz4PDs=" crossorigin></script>
 </body>
 </html>
